@@ -3,8 +3,8 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "策略紀律－ETF 漲跌提醒",
-  description: "策略紀律－ETF 漲跌提醒 App — 隱私權政策與服務條款",
+  title: "策略助手－ETF 漲跌提醒",
+  description: "策略助手－ETF 漲跌提醒 App — 隱私權政策與服務條款",
 };
 
 export default function RootLayout({
@@ -18,7 +18,7 @@ export default function RootLayout({
         <header className="border-b border-white/10">
           <nav className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
             <Link href="/privacy" className="text-lg font-bold text-[#22D3EE]">
-              策略紀律－ETF 漲跌提醒
+              策略助手－ETF 漲跌提醒
             </Link>
             <div className="flex gap-6 text-sm">
               <Link

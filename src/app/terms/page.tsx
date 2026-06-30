@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "服務條款 — 策略紀律－ETF 漲跌提醒",
+  title: "服務條款 — 策略助手－ETF 漲跌提醒",
 };
 
 export default function TermsPage() {
