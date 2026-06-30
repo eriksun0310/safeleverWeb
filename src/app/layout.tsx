@@ -27,12 +27,12 @@ export default function RootLayout({
               >
                 隱私權政策
               </Link>
-              <Link
+              {/* <Link
                 href="/terms"
                 className="text-white/70 transition-colors hover:text-white"
               >
                 服務條款
-              </Link>
+              </Link> */}
             </div>
           </nav>
         </header>
