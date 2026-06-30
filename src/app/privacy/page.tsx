@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "隱私權政策 — 安全槓桿",
+  title: "隱私權政策 — 策略紀律－ETF 漲跌提醒",
 };
 
 export default function PrivacyPage() {
@@ -11,7 +11,7 @@ export default function PrivacyPage() {
       <p className="text-sm text-white/50">生效日期：2026 年 7 月 1 日</p>
 
       <p>
-        感謝您使用「安全槓桿」（以下簡稱「本 App」）。本 App
+        感謝您使用「策略紀律－ETF 漲跌提醒」（以下簡稱「本 App」）。本 App
         由 PTalk（以下簡稱「我們」）開發與維運。我們非常重視您的隱私權，本隱私權政策將說明我們如何蒐集、使用、儲存及保護您的個人資料。
       </p>
 
